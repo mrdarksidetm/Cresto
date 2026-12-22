@@ -1,7 +1,7 @@
 # Cresto
 
 <p align="center">
-  <a href="https://github.com/junksidetm/Cresto"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
+  <a href="https://github.com/mrdarksidetm/Cresto"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
   <a href="https://codeberg.org/mrdarksidetm/Cresto"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
   <a href="https://gitlab.com/mrdarksidetm/Cresto"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
   <a href="https://github.com/Nevodev/Cresto"><img src="https://img.shields.io/badge/Upstream-Nevodev%2FCresto-blue?style=flat-square&logo=github" alt="Upstream Source" /></a>
@@ -92,7 +92,7 @@ I don't recommend you using `glasense-ui` at the time. It is still unfinished.
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/Cresto](https://github.com/junksidetm/Cresto)
+- **Main (GitHub)**: [github.com/mrdarksidetm/Cresto](https://github.com/mrdarksidetm/Cresto)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/Cresto](https://codeberg.org/mrdarksidetm/Cresto)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/Cresto](https://gitlab.com/mrdarksidetm/Cresto)
 - **Upstream Source**: [github.com/Nevodev/Cresto](https://github.com/Nevodev/Cresto)
@@ -106,8 +106,8 @@ See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party license att
 ---
 
 <div align="center">
-<a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+<a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io">
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.
